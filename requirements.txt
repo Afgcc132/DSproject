@@ -1,0 +1,14 @@
+pandas
+mlflow
+notebook
+scikit-learn
+matplotlib
+seaborn
+numpy
+python-box
+pyYAML
+ensure
+joblib
+Flask
+tqdm
+types-pyYAML
